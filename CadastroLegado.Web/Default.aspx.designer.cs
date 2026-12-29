@@ -1,0 +1,1 @@
+﻿namespace CadastroLegado.Web { public partial class _Default { protected global::System.Web.UI.WebControls.Panel Indicadores; } }

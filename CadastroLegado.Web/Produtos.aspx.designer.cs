@@ -1,0 +1,1 @@
+﻿namespace CadastroLegado.Web { public partial class Produtos { protected global::System.Web.UI.WebControls.Panel Painel; } }

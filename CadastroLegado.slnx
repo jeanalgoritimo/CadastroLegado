@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CadastroLegado.Dados/CadastroLegado.Dados.csproj" Id="090246eb-e126-4d0c-a140-d87ef67ee005" />
+  <Project Path="CadastroLegado.Negocio/CadastroLegado.Negocio.csproj" Id="ef3a45b9-0063-409f-98a4-c62488664f2b" />
+  <Project Path="CadastroLegado.Setup/CadastroLegado.Setup.csproj" Id="7fb5d0fc-e9a7-43bd-b38f-e32c695c5efc" />
+  <Project Path="CadastroLegado.Web/CadastroLegado.Web.csproj" Id="8547c66d-4e82-4d23-96bf-f6ecfc26f9d6" />
+</Solution>

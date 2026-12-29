@@ -1,0 +1,1 @@
+﻿<%@ Page Title="Dashboard" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="Default.aspx.cs" Inherits="CadastroLegado.Web._Default" %><asp:Content ID="BodyContent" ContentPlaceHolderID="MainContent" runat="server"><h1>Dashboard</h1><p>Gestão administrativa e comercial</p><asp:Panel ID="Indicadores" runat="server" CssClass="row g-3" /></asp:Content>

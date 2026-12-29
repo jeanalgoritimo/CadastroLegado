@@ -1,0 +1,1 @@
+﻿namespace CadastroLegado.Web { public partial class Bloqueios { protected global::System.Web.UI.WebControls.Label Mensagem; protected global::System.Web.UI.WebControls.GridView Grade; } }

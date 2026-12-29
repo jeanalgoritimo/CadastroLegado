@@ -1,0 +1,1 @@
+﻿namespace CadastroLegado.Web { public partial class Categorias { protected global::System.Web.UI.WebControls.Panel Painel; } }

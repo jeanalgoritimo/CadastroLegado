@@ -1,0 +1,7 @@
+﻿using System; using System.Data; using System.Data.SqlClient; using System.Collections.Generic;
+namespace CadastroLegado.Dados {
+ public class ComercialRepository {
+ public DataTable Consultar(string sql, params SqlParameter[] parametros) { using(var c=Conexao.Criar()) using(var cmd=new SqlCommand(sql,c)) using(var a=new SqlDataAdapter(cmd)) { cmd.Parameters.AddRange(parametros); var t=new DataTable(); a.Fill(t); return t; } }
+ public int Gravar(string sql, SqlParameter[] parametros, string autor, string evento, string descricao, string ip) { using(var c=Conexao.Criar()) { c.Open(); using(var tx=c.BeginTransaction()) { using(var cmd=new SqlCommand(sql,c,tx)) { cmd.Parameters.AddRange(parametros); if(cmd.ExecuteNonQuery()!=1) throw new InvalidOperationException("Registro não encontrado."); } using(var cmd=new SqlCommand("INSERT dbo.AuditoriaAutenticacao(Login,TipoEvento,Descricao,EnderecoIP) VALUES(@l,@e,@d,@ip)",c,tx)) { cmd.Parameters.Add("@l",SqlDbType.NVarChar,80).Value=autor; cmd.Parameters.Add("@e",SqlDbType.NVarChar,40).Value=evento; cmd.Parameters.Add("@d",SqlDbType.NVarChar,300).Value=descricao; cmd.Parameters.Add("@ip",SqlDbType.NVarChar,45).Value=(object)ip??DBNull.Value; cmd.ExecuteNonQuery(); } tx.Commit(); return 1; } } }
+ }
+}
